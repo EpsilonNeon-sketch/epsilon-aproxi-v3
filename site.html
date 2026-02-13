@@ -6374,7 +6374,13 @@ function clearSpreadsheet() {
 
 <body>
     <!-- Welcome/Login Page -->
-   
+   <div id="welcome-page" style="display: none;">
+       <h1>Welcome User</h1>
+       <button onclick="loginUser()" class="welcome-cta-button"> 
+                        <span>Access Platform</span>
+                        <i data-lucide="arrow-right" style="width: 22px; height: 22px;"></i>
+                    </button>
+       </div>
     <!-- Loading Screen -->
     <div id="loading-screen" style="background: #fff;">
         <img src="./ep-ap-lg.png" alt="Epsilon Aproxi Logo" style="height: 300px; width: 300px;">
